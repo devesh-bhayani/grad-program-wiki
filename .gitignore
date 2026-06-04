@@ -1,0 +1,17 @@
+# Keep raw sources PRIVATE — they often contain third-party / copyrighted /
+# personal material that must not be redistributed. The folder structure is
+# tracked (README + .gitkeep) but its contents are not.
+raw/*
+!raw/README.md
+!raw/.gitkeep
+!raw/assets/
+raw/assets/*
+!raw/assets/.gitkeep
+
+# Editor / app state
+.obsidian/
+.DS_Store
+
+# Optional: keep generated outputs private too (uncomment if sharing the repo)
+# outputs/*
+# !outputs/.gitkeep
